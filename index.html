@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>유전학 기말고사 퀴즈</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>유전학 기말고사 퀴즈 📚</h1>
+        <p>제공해주신 퀴즈를 모두 담았습니다. 100점 가자!</p>
+    </header>
+
+    <div class="container">
+        <div class="sidebar">
+            <h2>📚 챕터 선택</h2>
+            <ul class="chapter-list" id="chapterList">
+                <!-- Chapters injected by JS -->
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            
+            <div class="question-header">
+                <span class="question-badge" id="questionBadge">문제 1/12</span>
+                <span class="score-badge" id="scoreBadge">점수: 0점</span>
+            </div>
+
+            <div class="question-text" id="questionText">
+                챕터를 선택하여 학습을 시작하세요!
+            </div>
+
+            <div class="options" id="optionsContainer">
+                <!-- Options injected by JS -->
+            </div>
+
+            <div class="explanation" id="explanationBox">
+                <h4>📖 정답 및 해설</h4>
+                <p id="explanationText"></p>
+            </div>
+
+            <div class="controls">
+                <button id="prevBtn" disabled>⬅️ 이전 문제</button>
+                <button id="nextBtn" disabled>다음 문제 ➡️</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="questions_data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
